@@ -9,7 +9,7 @@ import retrofit2.converter.gson.GsonConverterFactory
  */
 object RetrofitClient {
     private const val BASE_URL =
-        "https://raw.githubusercontent.com/SebaCabrera1/Proyecto-Gestion-Documental-Movil-CMQ/main/"
+        "https://raw.githubusercontent.com/SebaCabrera1/cmq_salud_EV3/master/"
 
     val solicitudesApi: SolicitudesApiService by lazy {
         Retrofit.Builder()
